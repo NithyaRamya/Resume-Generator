@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left: Input Form -->
+    <div class="input-section">
+      <h2>Resume Generator</h2>
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="text" id="email" placeholder="Email">
+      <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+      <textarea id="experience" placeholder="Experience"></textarea>
+      <button onclick="generateResume()">Generate Resume</button>
+      <button onclick="window.print()">Download as PDF</button>
+    </div>
+
+    <!-- Right: Resume Preview -->
+    <div class="resume-preview" id="resumePreview">
+      <h1>Your Resume Will Appear Here</h1>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
